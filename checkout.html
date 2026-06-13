@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | PULSE WEAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="global-header">
+        <div class="logo">
+            <a href="index.html">PULSE WEAR</a>
+        </div>
+        <div style="color: var(--light-grey); font-size: 14px; text-transform: uppercase; letter-spacing: 1px;">
+            Secure Checkout 🔒
+        </div>
+    </header>
+
+    <section class="checkout-section" style="padding: 60px 5%; display: flex; gap: 50px;">
+        
+        <div class="checkout-form" style="width: 60%;">
+            <h2 style="font-size: 28px; font-weight: 900; text-transform: uppercase; margin-bottom: 30px;">Shipping Details</h2>
+            
+            <form id="checkoutForm" onsubmit="validateCheckout(event)">
+                <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+                    <div style="flex: 1;">
+                        <label style="display: block; margin-bottom: 8px; color: var(--light-grey);">First Name *</label>
+                        <input type="text" id="fname" required style="width: 100%; padding: 12px; background: var(--dark-grey); border: 1px solid var(--border-color); color: white;">
+                    </div>
+                    <div style="flex: 1;">
+                        <label style="display: block; margin-bottom: 8px; color: var(--light-grey);">Last Name *</label>
+                        <input type="text" id="lname" required style="width: 100%; padding: 12px; background: var(--dark-grey); border: 1px solid var(--border-color); color: white;">
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; color: var(--light-grey);">Email Address *</label>
+                    <input type="email" id="email" required style="width: 100%; padding: 12px; background: var(--dark-grey); border: 1px solid var(--border-color); color: white;">
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; color: var(--light-grey);">Street Address *</label>
+                    <input type="text" id="address" required style="width: 100%; padding: 12px; background: var(--dark-grey); border: 1px solid var(--border-color); color: white;">
+                </div>
+
+                <div style="margin-bottom: 30px;">
+                    <label style="display: block; margin-bottom: 8px; color: var(--light-grey);">City *</label>
+                    <input type="text" id="city" required style="width: 100%; padding: 12px; background: var(--dark-grey); border: 1px solid var(--border-color); color: white;">
+                </div>
+
+                <h3 style="font-size: 20px; margin-bottom: 15px; border-top: 1px solid var(--border-color); padding-top: 20px;">Payment Method</h3>
+                <div style="margin-bottom: 30px;">
+                    <label style="display: block; margin-bottom: 10px; cursor: pointer;">
+                        <input type="radio" name="payment" value="cod" checked style="margin-right: 10px;"> Cash on Delivery (COD)
+                    </label>
+                    <label style="display: block; cursor: pointer;">
+                        <input type="radio" name="payment" value="card" style="margin-right: 10px;"> Credit / Debit Card
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%; font-size: 16px;">PLACE ORDER</button>
+            </form>
+        </div>
+
+        <div class="mini-summary" style="width: 40%; background: var(--dark-grey); padding: 30px; height: fit-content;">
+            <h3 style="font-size: 18px; margin-bottom: 20px; border-bottom: 1px solid var(--border-color); padding-bottom: 10px;">In Your Bag</h3>
+            
+            <div style="display: flex; justify-content: space-between; margin-bottom: 10px; color: var(--light-grey); font-size: 14px;">
+                <span>Pulse Onyx Hoodie (x1)</span>
+                <span>Rs. 4,500</span>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border-color); font-weight: bold; font-size: 20px; color: var(--brand-blue);">
+                <span>Total to Pay</span>
+                <span>Rs. 4,500</span>
+            </div>
+        </div>
+
+    </section>
+
+    <script>
+        // Simple Form Validation JS for Checkout [cite: 66]
+        function validateCheckout(event) {
+            event.preventDefault(); // Stop form from submitting immediately
+            
+            let fname = document.getElementById('fname').value;
+            let address = document.getElementById('address').value;
+            let city = document.getElementById('city').value;
+
+            if(fname === "" || address === "" || city === "") {
+                alert("Please fill in all required fields.");
+            } else {
+                alert("Order Placed Successfully! Thank you for choosing PULSE WEAR.");
+                window.location.href = "index.html"; // Redirect to home
+            }
+        }
+    </script>
+</body>
+</html>

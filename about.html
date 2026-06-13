@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | PULSE WEAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="global-header">
+        <div class="logo">
+            <a href="index.html">PULSE WEAR</a>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="accessories.html">Accessories</a>
+            <a href="evoucher.html">E-Voucher</a>
+            <a href="about.html" class="active">About Us</a>
+        </nav>
+        <div class="header-icons">
+            <span class="icon cart-icon" id="cart-toggle" style="cursor: pointer;">🛒 <span id="cart-count">0</span></span>
+        </div>
+    </header>
+
+    <section class="about-hero" style="height: 60vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover; display: flex; align-items: center; justify-content: center; text-align: center;">
+        <div>
+            <h1 style="font-size: 64px; font-weight: 900; text-transform: uppercase;">OUR PULSE.</h1>
+            <p style="font-size: 20px; color: var(--light-grey); max-width: 600px; margin: 20px auto 0;">Redefining the boundaries between high-performance gym wear and premium streetwear.</p>
+        </div>
+    </section>
+
+    <section class="brand-story" style="padding: 100px 5%; display: flex; justify-content: center;">
+        <div style="max-width: 800px; text-align: center;">
+            <h2 style="font-size: 36px; font-weight: 800; margin-bottom: 30px; color: var(--brand-blue);">WHERE PERFORMANCE MEETS STREETWEAR</h2>
+            <p style="font-size: 18px; color: var(--light-grey); line-height: 1.8; margin-bottom: 20px;">
+                Founded with a vision to create apparel that doesn't just perform in the gym, but looks incredible on the streets. PULSE WEAR is built for the modern athlete—those who demand uncompromising quality, sharp aesthetics, and total functionality.
+            </p>
+            <p style="font-size: 18px; color: var(--light-grey); line-height: 1.8;">
+                Every piece is engineered using 4-way stretch, sweat-wicking premium fabrics. We don't believe in limits, and neither should your clothing.
+            </p>
+        </div>
+    </section>
+
+    <section class="contact-section" style="padding: 80px 5%; background-color: var(--dark-grey);">
+        <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+            <h3 style="font-size: 28px; font-weight: 800; margin-bottom: 20px;">GET IN TOUCH</h3>
+            <form style="display: flex; flex-direction: column; gap: 15px;">
+                <input type="text" placeholder="Your Name" style="padding: 15px; background: var(--brand-black); border: 1px solid var(--border-color); color: white;">
+                <input type="email" placeholder="Your Email" style="padding: 15px; background: var(--brand-black); border: 1px solid var(--border-color); color: white;">
+                <textarea placeholder="Your Message" rows="5" style="padding: 15px; background: var(--brand-black); border: 1px solid var(--border-color); color: white; resize: none;"></textarea>
+                <button type="button" class="btn-primary" style="align-self: flex-start; width: 100%;">SEND MESSAGE</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="cart-sidebar" class="cart-sidebar" style="position: fixed; top: 0; right: -400px; width: 400px; height: 100%; background: #222; z-index: 2000; box-shadow: -5px 0 15px rgba(0,0,0,0.5); transition: right 0.3s ease; padding: 30px; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 1px solid #333; padding-bottom: 15px;">
+            <h3 style="font-weight: 900; text-transform: uppercase;">Your Bag</h3>
+            <span id="close-cart" style="font-size: 28px; cursor: pointer; color: var(--brand-blue);">&times;</span>
+        </div>
+        <div id="cart-sidebar-items" style="flex: 1; overflow-y: auto; margin-bottom: 20px;">
+            <p style="color: var(--light-grey); text-align: center; margin-top: 50px;">Your bag is empty.</p>
+        </div>
+        <div style="border-top: 1px solid #333; padding-top: 20px;">
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; margin-bottom: 20px;">
+                <span>Total:</span>
+                <span style="color: var(--brand-blue);">Rs. <span id="cart-sidebar-total">0</span></span>
+            </div>
+            <a href="cart.html" class="btn-primary" style="display: block; text-align: center; width: 100%; margin-bottom: 10px;">View Full Cart</a>
+            <a href="checkout.html" class="btn-primary" style="display: block; text-align: center; width: 100%; background: white; color: black;">Checkout</a>
+        </div>
+    </div>
+
+    <footer class="global-footer">
+        </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

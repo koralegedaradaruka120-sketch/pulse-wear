@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Activewear | PULSE WEAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        ⚡ FREE SHIPPING FOR ALL ORDERS ABOVE RS. 10,000 ⚡
+    </div>
+
+    <header class="global-header">
+        <div class="logo">
+            <a href="index.html">PULSE WEAR</a>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="men.html" class="active">Men</a>
+            <a href="women.html">Women</a>
+            <a href="accessories.html">Accessories</a>
+            <a href="evoucher.html">E-Voucher</a>
+            <a href="about.html">About Us</a>
+        </nav>
+        <div class="header-icons">
+            <span class="icon">🔍</span>
+            <span class="icon cart-icon" id="cart-toggle" style="cursor: pointer;">🛒 <span id="cart-count">0</span></span>
+        </div>
+    </header>
+
+    <div class="page-header" style="text-align: center; padding: 60px 20px; border-bottom: 1px solid var(--border-color);">
+        <h1 style="font-size: 48px; font-weight: 900; text-transform: uppercase;">MEN'S COLLECTION</h1>
+        <p style="color: var(--light-grey); margin-top: 10px;">Engineered for strength. Styled for the streets.</p>
+    </div>
+
+    <section class="shop-container" style="display: flex; padding: 60px 5%; gap: 40px;">
+        
+        <aside class="filter-sidebar" style="width: 25%; background-color: var(--dark-grey); padding: 30px;">
+            <h3 style="margin-bottom: 20px; font-weight: 800; text-transform: uppercase;">Filters</h3>
+            
+            <div class="filter-group" style="margin-bottom: 20px;">
+                <h4 style="margin-bottom: 10px; color: var(--brand-blue);">Category</h4>
+                <label style="display: block; margin-bottom: 8px;"><input type="checkbox"> Hoodies</label>
+                <label style="display: block; margin-bottom: 8px;"><input type="checkbox"> T-Shirts</label>
+                <label style="display: block; margin-bottom: 8px;"><input type="checkbox"> Shorts</label>
+                <label style="display: block; margin-bottom: 8px;"><input type="checkbox"> Joggers</label>
+            </div>
+
+            <div class="filter-group">
+                <h4 style="margin-bottom: 10px; color: var(--brand-blue);">Size</h4>
+                <div style="display: flex; gap: 10px;">
+                    <button style="padding: 8px 15px; background: var(--brand-black); color: white; border: 1px solid var(--border-color);">S</button>
+                    <button style="padding: 8px 15px; background: var(--brand-black); color: white; border: 1px solid var(--border-color);">M</button>
+                    <button style="padding: 8px 15px; background: var(--brand-black); color: white; border: 1px solid var(--border-color);">L</button>
+                    <button style="padding: 8px 15px; background: var(--brand-black); color: white; border: 1px solid var(--border-color);">XL</button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="shop-main">
+            
+            <div class="shop-top-bar" style="display: flex; justify-content: space-between; margin-bottom: 30px;">
+                <span style="color: var(--light-grey);">Showing 12 Products</span>
+                <select style="background: var(--brand-black); color: white; border: 1px solid var(--border-color); padding: 5px 10px;">
+                    <option>Sort By: Newest</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://via.placeholder.com/400x500/1A1A1A/FFFFFF?text=Onyx+Hoodie');">
+                        <button class="quick-add-btn" onclick="addToCart('Pulse Onyx Drop-Shoulder Hoodie', 4500)">QUICK ADD - RS. 4,500</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pulse Onyx Drop-Shoulder Hoodie</h3>
+                        <p class="price">Rs. 4,500</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://via.placeholder.com/400x500/1A1A1A/FFFFFF?text=Vanguard+Tee');">
+                        <button class="quick-add-btn" onclick="addToCart('Vanguard Oversized Tee', 3200)">QUICK ADD - RS. 3,200</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Vanguard Oversized Tee</h3>
+                        <p class="price">Rs. 3,200</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://via.placeholder.com/400x500/1A1A1A/FFFFFF?text=Stealth+Shorts');">
+                        <button class="quick-add-btn" onclick="addToCart('Stealth Training Shorts', 2800)">QUICK ADD - RS. 2,800</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Stealth Training Shorts</h3>
+                        <p class="price">Rs. 2,800</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </section>
+
+    <div id="cart-sidebar" class="cart-sidebar" style="position: fixed; top: 0; right: -400px; width: 400px; height: 100%; background: #222; z-index: 2000; box-shadow: -5px 0 15px rgba(0,0,0,0.5); transition: right 0.3s ease; padding: 30px; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 1px solid #333; padding-bottom: 15px;">
+            <h3 style="font-weight: 900; text-transform: uppercase;">Your Bag</h3>
+            <span id="close-cart" style="font-size: 28px; cursor: pointer; color: var(--brand-blue);">&times;</span>
+        </div>
+        <div id="cart-sidebar-items" style="flex: 1; overflow-y: auto; margin-bottom: 20px;">
+            <p style="color: var(--light-grey); text-align: center; margin-top: 50px;">Your bag is empty.</p>
+        </div>
+        <div style="border-top: 1px solid #333; padding-top: 20px;">
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; margin-bottom: 20px;">
+                <span>Total:</span>
+                <span style="color: var(--brand-blue);">Rs. <span id="cart-sidebar-total">0</span></span>
+            </div>
+            <a href="cart.html" class="btn-primary" style="display: block; text-align: center; width: 100%; margin-bottom: 10px;">View Full Cart</a>
+            <a href="checkout.html" class="btn-primary" style="display: block; text-align: center; width: 100%; background: white; color: black;">Checkout</a>
+        </div>
+    </div>
+
+    <footer class="global-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 PULSE WEAR.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

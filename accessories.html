@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories & Gear | PULSE WEAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        ⚡ FREE SHIPPING FOR ALL ORDERS ABOVE RS. 10,000 ⚡
+    </div>
+
+    <header class="global-header">
+        <div class="logo">
+            <a href="index.html">PULSE WEAR</a>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="accessories.html" class="active">Accessories</a>
+            <a href="evoucher.html">E-Voucher</a>
+            <a href="about.html">About Us</a>
+        </nav>
+        <div class="header-icons">
+            <span class="icon" id="search-toggle" style="cursor: pointer;">🔍</span>
+            <span class="icon cart-icon" id="cart-toggle" style="cursor: pointer;">🛒 <span id="cart-count">0</span></span>
+        </div>
+    </header>
+
+    <div class="page-header" style="text-align: center; padding: 60px 20px; border-bottom: 1px solid var(--border-color);">
+        <h1 style="font-size: 48px; font-weight: 900; text-transform: uppercase;">GEAR & ACCESSORIES</h1>
+        <p style="color: var(--light-grey); margin-top: 10px;">Equip yourself for the grind.</p>
+    </div>
+
+    <section class="shop-container" style="display: flex; padding: 60px 5%; gap: 40px;">
+        
+        <aside class="filter-sidebar" style="width: 25%; background-color: var(--dark-grey); padding: 30px;">
+            <h3 style="margin-bottom: 20px; font-weight: 800; text-transform: uppercase;">Filters</h3>
+            
+            <div class="filter-group" style="margin-bottom: 20px;">
+                <h4 style="margin-bottom: 10px; color: var(--brand-blue);">Equipment Type</h4>
+                <label style="display: block; margin-bottom: 8px;"><input type="checkbox"> Gym Bags</label>
+                <label style="display: block; margin-bottom: 8px;"><input type="checkbox"> Lifting Belts</label>
+                <label style="display: block; margin-bottom: 8px;"><input type="checkbox"> Wrist Wraps</label>
+                <label style="display: block; margin-bottom: 8px;"><input type="checkbox"> Bottles</label>
+            </div>
+        </aside>
+
+        <main class="shop-main">
+            <div class="shop-top-bar" style="display: flex; justify-content: space-between; margin-bottom: 30px;">
+                <span style="color: var(--light-grey);">Showing 8 Products</span>
+            </div>
+
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://via.placeholder.com/400x500/1A1A1A/FFFFFF?text=Onyx+Duffel');">
+                        <button class="quick-add-btn" onclick="addToCart('Onyx Gym Duffel Bag', 6500)">QUICK ADD - RS. 6,500</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Onyx Gym Duffel Bag</h3>
+                        <p class="price">Rs. 6,500</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://via.placeholder.com/400x500/1A1A1A/FFFFFF?text=Lifting+Belt');">
+                        <button class="quick-add-btn" onclick="addToCart('Stealth Leather Lifting Belt', 4800)">QUICK ADD - RS. 4,800</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Stealth Leather Lifting Belt</h3>
+                        <p class="price">Rs. 4,800</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://via.placeholder.com/400x500/1A1A1A/FFFFFF?text=Wrist+Wraps');">
+                        <button class="quick-add-btn" onclick="addToCart('Heavy Duty Wrist Wraps', 1500)">QUICK ADD - RS. 1,500</button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Heavy Duty Wrist Wraps</h3>
+                        <p class="price">Rs. 1,500</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </section>
+
+    <footer class="global-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 PULSE WEAR.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

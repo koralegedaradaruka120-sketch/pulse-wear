@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PULSE WEAR | Sale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        ⚡ FREE SHIPPING FOR ALL ORDERS ABOVE RS. 10,000 ⚡
+    </div>
+
+    <header class="global-header">
+        <div class="logo">PULSE WEAR</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="accessories.html">Accessories</a>
+            <a href="evoucher.html">E-Voucher</a>
+            <a href="sale.html" class="active">Sale</a>
+            <a href="about.html">About Us</a>
+        </nav>
+        <div class="header-icons">
+            <span class="search-icon">🔍</span>
+            <span class="cart-icon" id="cart-toggle">🛒 <span id="cart-count">0</span></span>
+        </div>
+    </header>
+
+    <section class="sale-hero">
+        <div class="hero-content">
+            <h1>LIMITED-TIME SALE</h1>
+            <p>Shop our best-performing activewear at up to 50% off. Only while stocks last — performance gear designed for every move.</p>
+            <a href="#sale-items" class="btn-primary">SHOP SALE NOW</a>
+        </div>
+    </section>
+
+    <section id="sale-items" class="product-grid">
+        <article class="product-card">
+            <div class="product-image" style="background-image: url('sale-1.jpg');"></div>
+            <div class="product-details">
+                <span class="product-tag">Best Seller</span>
+                <h3>Velocity Compression Leggings</h3>
+                <p>High-performance compression leggings with sweat-wicking fabric and sleek street-ready design.</p>
+                <div class="product-price">Rs. 1,999 <span style="text-decoration: line-through; color: var(--text-muted); font-size: 14px;">Rs. 2,999</span></div>
+                <a href="#" class="btn-primary">Add to Cart</a>
+            </div>
+        </article>
+        <article class="product-card">
+            <div class="product-image" style="background-image: url('sale-2.jpg');"></div>
+            <div class="product-details">
+                <span class="product-tag">Limited</span>
+                <h3>Impulse Performance Tee</h3>
+                <p>Ultra-soft performance tee with breathability panels for training and all-day wear.</p>
+                <div class="product-price">Rs. 1,299 <span style="text-decoration: line-through; color: var(--text-muted); font-size: 14px;">Rs. 1,899</span></div>
+                <a href="#" class="btn-primary">Add to Cart</a>
+            </div>
+        </article>
+        <article class="product-card">
+            <div class="product-image" style="background-image: url('sale-3.jpg');"></div>
+            <div class="product-details">
+                <span class="product-tag">Clearance</span>
+                <h3>Core Runner Jacket</h3>
+                <p>Lightweight jacket built for cooler workouts with water-resistant panels and reflective details.</p>
+                <div class="product-price">Rs. 2,499 <span style="text-decoration: line-through; color: var(--text-muted); font-size: 14px;">Rs. 3,499</span></div>
+                <a href="#" class="btn-primary">Add to Cart</a>
+            </div>
+        </article>
+    </section>
+
+    <div id="cart-sidebar" class="cart-sidebar" style="position: fixed; top: 0; right: -400px; width: 400px; height: 100%; background: #222; z-index: 2000; box-shadow: -5px 0 15px rgba(0,0,0,0.5); transition: right 0.3s ease; padding: 30px; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 1px solid #333; padding-bottom: 15px;">
+            <h3 style="font-weight: 900; text-transform: uppercase;">Your Bag</h3>
+            <span id="close-cart" style="font-size: 28px; cursor: pointer; color: var(--brand-blue);">&times;</span>
+        </div>
+        <div id="cart-sidebar-items" style="flex: 1; overflow-y: auto; margin-bottom: 20px;">
+            <p style="color: var(--light-grey); text-align: center; margin-top: 50px;">Your bag is empty.</p>
+        </div>
+        <div style="border-top: 1px solid #333; padding-top: 20px;">
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; margin-bottom: 20px;">
+                <span>Total:</span>
+                <span style="color: var(--brand-blue);">Rs. <span id="cart-sidebar-total">0</span></span>
+            </div>
+            <a href="cart.html" class="btn-primary" style="display: block; text-align: center; width: 100%; margin-bottom: 10px;">View Full Cart</a>
+            <a href="checkout.html" class="btn-primary" style="display: block; text-align: center; width: 100%; background: white; color: black;">Checkout</a>
+        </div>
+    </div>
+
+    <footer class="global-footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h3>PULSE WEAR</h3>
+                <p>Where Performance Meets Streetwear.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Size Guide</a>
+                <a href="#">Returns</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
